@@ -30,7 +30,9 @@
 إذا طلعت لك مشكلة، افتح Issue واكتب نسختك من ستيم أو GOG.
 
 ## الحقوق
-هذا التعريب من عملي. لا تعيد نشره باسمك، ولا تعدل عليه وتنشره بدون إذني.
+- **النشر:** عادي تنشر التعريب وتشاركه في أي مكان.
+- **التعديل:** عادي تعدل عليه وتنشر نسختك المعدلة.
+- **الشرط:** حقوقي تبقى موجودة. اذكر إن التعريب الأصلي لي وحط رابط هذي الصفحة، ولا تشيل حقوقي من القائمة الرئيسية، ولا تقول إنه تعريبك أنت.
 
 تعريب من صنع معجبين، وليس رسميا ولا تابعا لـ Bethesda أو Obsidian. اللعبة وحقوقها لأصحابها، ولازم تملك اللعبة عشان يشتغل. الخط العربي: Vazirmatn (رخصة SIL OFL 1.1).
 
@@ -38,4 +40,4 @@
 
 ---
 
-**Fallout: New Vegas – Arabic translation (v1.2).** Unofficial fan translation of the base game and all DLC. Download the zip from the link above. Requires the English version of the game (Steam or GOG). My own project, translated entirely with AI. Claude did the text review and fixes, the Arabic font and the launcher.
+**Fallout: New Vegas – Arabic translation (v1.2).** Unofficial fan translation of the base game and all DLC. Download the zip from the link above. Requires the English version of the game (Steam or GOG). You may share and modify it, as long as you credit me, link to this page, keep the credit in the main menu and do not claim it as your own. My own project, translated entirely with AI. Claude did the text review and fixes, the Arabic font and the launcher.
