@@ -9,7 +9,7 @@
 param([string]$Action = '', [switch]$NoGui, [string]$GamePath = '', [string]$DocsPath = '', [string]$LocalPath = '', [string]$SnapshotPath = '')
 
 $ErrorActionPreference = 'Stop'
-$Version = '1.3'
+$Version = '1.4'
 $Title = 'تعريب فولاوت: نيو فيغاس'
 $SteamIds = @('22380', '22490')
 $utf8 = New-Object System.Text.UTF8Encoding($false)
