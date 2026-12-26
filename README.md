@@ -6,10 +6,10 @@
 
 تعريب كامل للعبة الأساسية وكل الإضافات: الحوارات، القوائم، البيب-بوي، الأغراض، المهام، الكمبيوترات والملاحظات.
 
-**النسخة:** 1.2
+**النسخة:** 1.3
 
 ## التحميل
-**[اضغط هنا وحمّل التعريب v1.2](https://github.com/zxsolid1115/Fallout-New-Vegas-Arabic/raw/main/Fallout-New-Vegas-Arabic-v1.2.zip)**
+**[اضغط هنا وحمّل التعريب v1.3](https://github.com/zxsolid1115/Fallout-New-Vegas-Arabic/raw/main/Fallout-New-Vegas-Arabic-v1.3.zip)**
 
 ## التركيب باللانشر
 1. فك الملف المضغوط وسكّر اللعبة.
@@ -42,4 +42,4 @@
 
 ---
 
-**Fallout: New Vegas – Arabic translation (v1.2).** Unofficial fan translation of the base game and all DLC. Download the zip from the link above. Requires the English version of the game (Steam or GOG). You are welcome to share and modify it: just credit me and mention that your version is based on my translation. Selling it, or adding viruses or other harmful files to it, is not allowed. My own project, translated entirely with AI. Claude did the text review and fixes, the Arabic font and the launcher.
+**Fallout: New Vegas – Arabic translation (v1.3).** Unofficial fan translation of the base game and all DLC. Download the zip from the link above. Requires the English version of the game (Steam or GOG). You are welcome to share and modify it: just credit me and mention that your version is based on my translation. Selling it, or adding viruses or other harmful files to it, is not allowed. My own project, translated entirely with AI. Claude did the text review and fixes, the Arabic font and the launcher.
