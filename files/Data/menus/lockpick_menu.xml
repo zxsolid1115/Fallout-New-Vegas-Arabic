@@ -1,0 +1,473 @@
+<!-- lockpick_menu.xml -->
+<!-- 
+// ZENIMAX MEDIA PROPRIETARY INFORMATION
+//
+// This software is developed and/or supplied under the terms of a license
+// or non-disclosure agreement with ZeniMax Media Inc. and may not be copied
+// or disclosed except in accordance with the terms of that agreement.
+//
+//   Copyright (c) 1999 ZeniMax Media Incorporated.
+//   All Rights Reserved.
+//
+// ZeniMax Media Incorporated, Rockville, Maryland 20850
+// http://www.zenimax.com
+//
+// FILE			lockpick_menu.xml
+// VERSION		1.0
+// AUTHOR:		Ricardo Gonzalez
+// DATE			7-19-2007
+-->
+<menu name="LockPickMenu">
+	<class> &LockPickMenu; </class>
+	<stackingtype> &no_click_past; </stackingtype>
+	
+	<!-- XBox 360 control bindings -->
+	<xbuttonx>	<ref src="LPM_ForceLockButton" trait="clicked"/></xbuttonx>
+	<xbuttony>	<ref src="LPM_DebugModeButton" trait="clicked"/></xbuttony>
+	<xbuttonb>	<ref src="LPM_ExitButton" trait="clicked"/></xbuttonb>
+	<xbuttonlt>	<ref src="LPM_Tweak_SweetSpotDecr" trait="clicked"/></xbuttonlt>
+	<xbuttonrt><ref src="LPM_Tweak_SweetSpotIncr" trait="clicked"/></xbuttonrt>
+	<xbuttonlb><ref src="LPM_Tweak_ConcentricDecr" trait="clicked"/></xbuttonlb>
+	<xbuttonrb><ref src="LPM_Tweak_ConcentricIncr" trait="clicked"/></xbuttonrb>
+	
+	<_PCButton_F>	LPM_ForceLockButton </_PCButton_F>
+	<_PCButton_E>	LPM_ExitButton </_PCButton_E>
+		
+	<_DebugMode> &false; </_DebugMode>		<!-- If true, show debugging menu elements -->
+	
+	<rect name="NOGLOW_BRANCH">
+		<id> &noglow_branch; </id>
+		
+		<!-- ===== MAIN POSITIONING RECT ===== -->
+		<rect name="LPM_MainRect">
+			<!-- Centered on screen-->
+			<x>
+				<copy src="screen()" trait="width"/>
+				<sub src="me()" trait="width"/>
+				<div> 2 </div>
+			</x>
+			<y>
+				<copy src="screen()" trait="height"/>
+				<sub src="me()" trait="height"/>
+				<div> 2 </div>
+			</y>
+			
+			<!-- Total size of the safe zone -->
+			<width>
+				<copy src="screen()" trait="width"/>
+				<sub>
+					<copy src="screen()" trait="cropx"/>
+					<mul> 4 </mul>
+				</sub>
+			</width>
+			<height>
+				<copy src="screen()" trait="height"/>
+				<sub>
+					<copy src="screen()" trait="cropy"/>
+					<mul> 4 </mul>
+				</sub>
+			</height>
+			
+			<locus> &true; </locus>
+			<systemcolor> &hudmain; </systemcolor>
+			<depth> 2 </depth>
+
+			<!--	===== INFO RECT ===== -->
+			<rect name="LPM_InfoRect">
+				<x> 10 </x>
+				<y>
+					<copy src="parent()" trait="height"/>
+					<sub src="me()" trait="height"/>
+					<sub> 10 </sub>
+				</y>
+				<width> 400 </width>
+				<height> 175 </height>
+				<locus> &true; </locus>
+				
+				<!-- Bracket -->
+				<image name="LPM_TopFadeLine">
+					<filename> Interface\Shared\Line\fade_to_top.dds </filename>
+					<texatlas> Interface\InterfaceShared.tai </texatlas>
+					<zoom> &scale; </zoom>
+					<width> <copy src="globals()" trait="_line_thickness"/></width>
+					<height> 30 </height>
+				</image>
+				
+				<image name="LPM_LeftBorder">
+					<filename> Interface\Shared\Line\solid.dds </filename>
+					<texatlas> Interface\InterfaceShared.tai </texatlas>
+					<y> 28 </y>
+					<width> <copy src="globals()" trait="_line_thickness"/></width>
+					<height>
+						<copy src="parent()" trait="height"/>
+						<sub> 30 </sub>
+					</height>
+				</image>
+				
+				<image name="LPM_BottomBorder">
+					<filename> Interface\Shared\Line\solid.dds </filename>
+					<texatlas> Interface\InterfaceShared.tai </texatlas>
+					<y>
+						<copy src="parent()" trait="height"/>
+						<sub src="me()" trait="height"/>
+					</y>
+					<height> <copy src="globals()" trait="_line_thickness"/></height>
+					<width>
+						<copy src="parent()" trait="width"/>
+						<sub> 30 </sub>
+					</width>
+				</image>
+				
+				<image name="LPM_RightFadeLine">
+					<filename> Interface\Shared\Line\fade_to_right.dds </filename>
+					<texatlas> Interface\InterfaceShared.tai </texatlas>
+					<zoom> &scale; </zoom>
+					<x> <copy src="sibling(LPM_BottomBorder)" trait="width"/> <sub> 2 </sub></x>
+					<y> <copy src="sibling(LPM_BottomBorder)" trait="y"/> </y>
+					<height> <copy src="globals()" trait="_line_thickness"/></height>
+					<width> 30 </width>
+				</image>
+				
+				<!-- ===== INFO DISPLAYS ===== -->
+				<!-- Player skill -->
+				<rect name="LPM_SkillDisplay">
+					<id> 0 </id>
+					<_Value></_Value>
+					
+					<x> 20 </x>
+					<y> 35 </y>
+					<width>
+						<copy src="parent()" trait="width"/>
+						<sub> 80 </sub>
+					</width>
+					<locus> &true; </locus>
+					
+					<text name="LPM_SkillTitle">
+						<font> 7 </font>
+						<string> &-sLockpickSkillText; </string>
+					</text>
+					
+					<text name="LPM_SkillValue">
+						<font> 7 </font>
+						<string> <copy src="parent()" trait="_Value"/> </string>
+						<justify> &right; </justify>
+						<x> <copy src="parent()" trait="width"/> </x>
+					</text>
+				</rect>
+				
+				<!-- # picks remaining -->
+				<rect name="LPM_PickCountDisplay">
+					<id> 1 </id>
+					<_Value></_Value>
+					
+					<x> 20 </x>
+					<y> 80 </y>
+					<width> <copy src="sibling(LPM_SkillDisplay)" trait="width"/> </width>
+					<locus> &true; </locus>
+					
+					<text name="LPM_PickCountTitle">
+						<font> 7 </font>
+						<string> &-sPicksRemainingText; </string>
+					</text>
+					
+					<text name="LPM_PickCountValue">
+						<font> 7 </font>
+						<string> <copy src="parent()" trait="_Value"/> </string>
+						<justify> &right; </justify>
+						<x> <copy src="parent()" trait="width"/> </x>
+					</text>
+				</rect>
+				
+				<!-- Lock difficulty -->
+				<rect name="LPM_LevelDisplay">
+					<id> 2 </id>
+					<_Value></_Value>
+					
+					<x> 20 </x>
+					<y> 125 </y>
+					<width> <copy src="sibling(LPM_SkillDisplay)" trait="width"/> </width>
+					<locus> &true; </locus>
+					
+					<text name="LPM_LevelTitle">
+						<font> 7 </font>
+						<string> &-sLockLevelText; </string>
+					</text>
+					
+					<text name="LPM_LevelValue">
+						<font> 7 </font>
+						<string> <copy src="parent()" trait="_Value"/> </string>
+						<justify> &right; </justify>
+						<x> <copy src="parent()" trait="width"/> </x>
+					</text>
+				</rect>				
+			</rect>		<!-- end LPM_InfoRect  -->
+			
+			<!-- ===== TWEAKING VARIABLES RECT ===== -->
+			<rect name="LPM_TweakRect">
+				<x> 10 </x>
+				<y> 100 </y>
+				<width> 350 </width>
+				<locus> &true; </locus>
+				<visible> <copy src="io()" trait="_DebugMode"/> </visible>
+				
+				<text name="LPM_Tweak_SweetSpotTitle">
+					<font> 7 </font>
+					<string> ´¤£¡ûé®£¢ ´ÕÁ«£¢ </string>
+				</text>
+				
+				<image name="LPM_Tweak_SweetSpotIncr">
+					<id>3</id>
+					<filename>
+						<copy> &xbox; </copy>
+						<copy src="me()" trait="_Filename_"></copy>
+					</filename>
+					<texatlas> Interface\InterfaceShared.tai </texatlas>
+					
+					<x>
+						<copy src="parent()" trait="width"/>
+						<sub src="me()" trait="width"/>
+					</x>
+					<y>
+						<copy src="me()" trait="height"/>
+						<div> -2 </div>
+						<add> 15 </add>
+					</y>
+					<width> 64 </width>
+					<height> 64 </height>
+					<target> &true; </target>
+					
+					<_Filename_0> glow_arrow_left.dds </_Filename_0>
+					<_Filename_1> glow_general_button_rt.dds </_Filename_1>
+				</image>
+				
+				<text name="LPM_Tweak_SweetSpotValue">
+					<id>4</id>
+					<font> 7 </font>
+					<justify> &center; </justify>
+					
+					<x>
+						<copy src="sibling(LPM_Tweak_SweetSpotIncr)" trait="x"/>
+						<sub> 25 </sub>
+					</x>
+				</text>
+				
+				<image name="LPM_Tweak_SweetSpotDecr">
+					<id>5</id>
+					<filename>
+						<copy> &xbox; </copy>
+						<copy src="me()" trait="_Filename_"></copy>
+					</filename>
+					<texatlas> Interface\InterfaceShared.tai </texatlas>
+					
+					<x>
+						<copy src="sibling(LPM_Tweak_SweetSpotValue)" trait="x"/>
+						<sub src="me()" trait="width"/>
+						<sub> 20 </sub>
+					</x>
+					<y>
+						<copy src="me()" trait="height"/>
+						<div> -2 </div>
+						<add> 15 </add>
+					</y>
+					<width> 64 </width>
+					<height> 64 </height>
+					<target> &true; </target>
+					
+					<_Filename_0> glow_arrow_right.dds </_Filename_0>
+					<_Filename_1> glow_general_button_lt.dds </_Filename_1>
+				</image>
+				
+				<text name="LPM_Tweak_ConcentricTitle">
+					<font> 7 </font>
+					<string> áÀ¥®£¢ Ô¨Æ¬¦ </string>
+					<y> 50 </y>
+				</text>
+				
+				<image name="LPM_Tweak_ConcentricIncr">
+					<id>6</id>
+					<filename>
+						<copy> &xbox; </copy>
+						<copy src="me()" trait="_Filename_"></copy>
+					</filename>
+					<texatlas> Interface\InterfaceShared.tai </texatlas>
+					
+					<x>
+						<copy src="parent()" trait="width"/>
+						<sub src="me()" trait="width"/>
+					</x>
+					<y> 32 </y>
+					<width> 64 </width>
+					<height> 64 </height>
+					<target> &true; </target>
+					
+					<_Filename_0> glow_arrow_left.dds </_Filename_0>
+					<_Filename_1> glow_general_button_rb.dds </_Filename_1>
+				</image>
+				
+				<text name="LPM_Tweak_ConcentricValue">
+					<id>7</id>
+					<font> 7 </font>
+					<justify> &center; </justify>
+					
+					<x>
+						<copy src="sibling(LPM_Tweak_ConcentricIncr)" trait="x"/>
+						<sub> 25 </sub>
+					</x>
+					<y> 50 </y>
+				</text>
+				
+				<image name="LPM_Tweak_ConcentricDecr">
+					<id>8</id>
+					<filename>
+						<copy> &xbox; </copy>
+						<copy src="me()" trait="_Filename_"></copy>
+					</filename>
+					<texatlas> Interface\InterfaceShared.tai </texatlas>
+					
+					<x>
+						<copy src="sibling(LPM_Tweak_ConcentricValue)" trait="x"/>
+						<sub src="me()" trait="width"/>
+						<sub> 20 </sub>
+					</x>
+					<y> 32 </y>
+					
+					<width> 64 </width>
+					<height> 64 </height>
+					<target> &true; </target>
+					
+					<_Filename_0> glow_arrow_right.dds </_Filename_0>
+					<_Filename_1> glow_general_button_lb.dds </_Filename_1>
+				</image>
+			</rect>
+			
+			<!-- ===== BUTTON RECT ===== -->
+			<rect name="LPM_ButtonRect">
+				<x>
+					<copy src="parent()" trait="width"/>
+					<sub> 50 </sub>
+				</x>
+				<y>
+					<copy src="sibling(LPM_InfoRect)" trait="y"/>
+					<add> 72 </add>
+				</y>
+				<locus> &true; </locus>
+				<depth> 6 </depth>
+				
+				<!-- Force Lock: Attempts to force the lock open -->
+				<hotrect name="LPM_ForceLockButton">
+					<include src="text_box.xml"/>
+					<id> 9 </id>
+					
+					<_xbox_button> &xbuttonx; </_xbox_button>
+					<string></string>		<!-- Set in code -->
+					<justify> &right; </justify>
+					<_glow> &true; </_glow>
+					<_verbuf> 9 </_verbuf>
+					<_PCButtonText> &-sPCMenuHintF; </_PCButtonText>
+				</hotrect>
+				
+				<!-- Exit: Exits menu -->
+				<hotrect name="LPM_ExitButton">
+					<include src="text_box.xml"/>
+					<id> 10 </id>
+					
+					<_y>
+						<copy src="sibling(LPM_ForceLockButton)" trait="_y"/>
+						<add src="sibling(LPM_ForceLockButton)" trait="height"/>
+					</_y>
+					<_xbox_button> &xbuttonb; </_xbox_button>
+					<string> &-sExit; </string>
+					<justify> &right; </justify>
+					<_glow> &true; </_glow>
+					<_verbuf> 9 </_verbuf>
+					<_PCButtonText> &-sPCMenuHintE; </_PCButtonText>
+				</hotrect>
+			</rect>		<!-- end LPM_ButtonRect -->
+			
+			<!-- Status text: Displays message on pick break / success -->
+			<text name="LPM_StatusText">
+				<id> 11 </id>
+				<font> 7 </font>
+				<justify> &right; </justify>
+				<x> <copy src="sibling(LPM_ButtonRect)" trait="x"/> </x>
+				<y> 450 </y>
+				<visible> &false; </visible>
+			</text>
+			
+			<!-- ===== DEBUG DISPLAYS ===== -->
+			<text name="LPM_PickHealthText">
+				<id> 12 </id>
+				<font> 7 </font>
+				<justify> &right; </justify>
+				<x> <copy src="sibling(LPM_StatusText)" trait="x"/> </x>
+				<y> 240 </y>
+				<visible> <copy src="io()" trait="_DebugMode"/> </visible>
+			</text>
+			
+			<!-- Detect area: Cursor is invisible in this area -->
+			<hotrect name="LPM_DetectArea">
+				<id> 13 </id>
+				<_selected> &true; </_selected>
+				
+				<x>
+					<copy src="screen()" trait="width"/>
+					<sub src="me()" trait="width"/>
+					<div> 2 </div>
+				</x>
+				<y> -80 </y>
+				<width> <copy src="sibling(LPM_DetectMeter)" trait="width"/> </width>
+				<height> 720 </height>
+				<alpha> 0 </alpha>
+				<depth> 5 </depth>
+			</hotrect>
+			
+			<!-- Detect Meter / Arrow: Shows sweet spots and lockpick position -->
+			<hotrect name="LPM_DetectMeter">
+				<id> 14 </id>
+			
+				<y> 50 </y>
+				<width> <copy src="parent()" trait="width"/> </width>
+				<height> 10 </height>
+				<depth> 3 </depth>
+				<alpha> 64 </alpha>
+				<locus> &true; </locus>
+				<clipwindow> &true; </clipwindow>
+				<visible> <copy src="io()" trait="_DebugMode"/> </visible>
+			</hotrect>
+			
+			<image name="LPM_DetectArrow">
+				<id> 15 </id>
+				<filename>Interface\HUD\glow_XP_bar_pointer.dds</filename>
+				<texatlas> Interface\InterfaceShared.tai </texatlas>
+				<width> 38 </width>
+				<height> 24 </height>
+				<_x>
+					<copy src="sibling(LPM_DetectMeter)" trait="width"/>
+					<div> 2 </div>
+				</_x>
+				<x>
+					<copy src="me()" trait="_x"/>
+					<add src="sibling(LPM_DetectMeter)" trait="x"/>
+					<sub>
+						<copy src="me()" trait="width"/>
+						<div> 2 </div>
+					</sub>
+				</x>
+				<y> 20 </y>
+				<brightness> &uselocalcolor; </brightness>
+				<visible> <copy src="io()" trait="_DebugMode"/> </visible>
+			</image>
+		</rect>		<!-- end LPM_MainRect -->
+	</rect>	<!-- end NOGLOW_BRANCH -->
+	
+	<!-- Sweet spot area: colored rectangle showing area in which the lock turns -->
+	<template name="LPM_SweetSpotTemplate">
+		<image name="LPM_SweetSpot">		
+			<filename> Interface\Shared\Line\solid.dds </filename>
+			<texatlas> Interface\InterfaceShared.tai </texatlas>
+			<height> <copy src="parent()" trait="height"/> </height>
+			<brightness> &uselocalcolor; </brightness>
+			<clips> &true; </clips>
+		</image>
+	</template>
+</menu>

@@ -1,0 +1,41 @@
+<div dir="rtl">
+
+# تعريب Fallout: New Vegas
+
+هذا تعريبي أنا، وهو تعريب بالذكاء الاصطناعي (AI) بالكامل، واشتغلت عليه مع Claude.
+
+تعريب كامل للعبة الأساسية وكل الإضافات: الحوارات، القوائم، البيب-بوي، الأغراض، المهام، الكمبيوترات والملاحظات.
+
+**النسخة:** 1.2
+
+## التحميل
+**[اضغط هنا وحمّل التعريب v1.2](https://github.com/zxsolid1115/Fallout-New-Vegas-Arabic/raw/main/Fallout-New-Vegas-Arabic-v1.2.zip)**
+
+## التركيب باللانشر
+1. فك الملف المضغوط وسكّر اللعبة.
+2. اضغط دبل كلك على `لانشر التعريب.bat`.
+3. اضغط «تثبيت / إصلاح التعريب»، وبعدها «تشغيل اللعبة».
+
+## التركيب اليدوي
+1. انسخ مجلد `Data` اللي داخل `files` إلى مجلد اللعبة، جنب `FalloutNV.exe`.
+2. شغّل `FalloutNVLauncher.exe`، واضغط Data Files، وحط صح على `Arabic_FalloutNV.esp` وعلى تعريب كل إضافة عندك فقط.
+3. في `Documents\My Games\FalloutNV\Fallout.ini`، تحت `[Archive]`، خل `bInvalidateOlderFiles=1`.
+
+## كيف انعمل التعريب
+التعريب AI بالكامل. Claude راجع الترجمة وصلّحها، وسوّى الخط العربي واللانشر. إذا لقيت كلمة غلط أو نص مقصوص، افتح Issue وحط صورة.
+
+## المتطلبات
+نسخة إنجليزية أصلية من اللعبة، من **ستيم أو GOG**. التعريب واللانشر يركبون على الاثنين، واللانشر يلقى مكان اللعبة بنفسه.
+
+إذا طلعت لك مشكلة، افتح Issue واكتب نسختك من ستيم أو GOG.
+
+## الحقوق
+هذا التعريب من عملي. لا تعيد نشره باسمك، ولا تعدل عليه وتنشره بدون إذني.
+
+تعريب من صنع معجبين، وليس رسميا ولا تابعا لـ Bethesda أو Obsidian. اللعبة وحقوقها لأصحابها، ولازم تملك اللعبة عشان يشتغل. الخط العربي: Vazirmatn (رخصة SIL OFL 1.1).
+
+</div>
+
+---
+
+**Fallout: New Vegas – Arabic translation (v1.2).** Unofficial fan translation of the base game and all DLC. Download the zip from the link above. Requires the English version of the game (Steam or GOG). My own project, translated entirely with AI. Claude did the text review and fixes, the Arabic font and the launcher.

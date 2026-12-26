@@ -1,0 +1,221 @@
+{
+ "package": "Fallout New Vegas Arabic",
+ "version": "1.2",
+ "files": [
+  {
+   "path": "Arabic_CaravanPack.esp",
+   "size": 1645,
+   "sha256": "0BDA82818F50574569FD2BD512B821EC202C59FBF9F723A171234BFF5A488DBC"
+  },
+  {
+   "path": "Arabic_ClassicPack.esp",
+   "size": 2887,
+   "sha256": "09F452A130DA38D60785F7F9016C15A425585706FBBC5026E9CFEC61F805E97A"
+  },
+  {
+   "path": "Arabic_DeadMoney.esp",
+   "size": 1922657,
+   "sha256": "035C5DCE1DE518C0DCDBB97B79573153DB21CAD7959558EBE7FCF6781DB27789"
+  },
+  {
+   "path": "Arabic_FalloutNV.esp",
+   "size": 20747286,
+   "sha256": "4B1DD6C15E04D77D0CB51F4B9EE65BB65E4A8BDBC3B96BBD377FB82105F93690"
+  },
+  {
+   "path": "Arabic_GunRunnersArsenal.esp",
+   "size": 109000,
+   "sha256": "2943B8E044DC945F3781FFC916AB193420F319A4F326CC940AF4258D0A47308C"
+  },
+  {
+   "path": "Arabic_HonestHearts.esp",
+   "size": 1277953,
+   "sha256": "82AD5F2D30A69A8D366985F0D16F02FCE27F418B79956BBA1297AE8DDB988761"
+  },
+  {
+   "path": "Arabic_LonesomeRoad.esp",
+   "size": 1078375,
+   "sha256": "5926F03EBC05181C5C79943D4795996F4EAAB65BD00A91EDDD11CE46714A7ED6"
+  },
+  {
+   "path": "Arabic_MercenaryPack.esp",
+   "size": 1733,
+   "sha256": "C48BF0E1B9CBBE2D5802C79AC505052ECCF33FC1238DB586BF00E7D80B8E6789"
+  },
+  {
+   "path": "Arabic_OldWorldBlues.esp",
+   "size": 1745312,
+   "sha256": "F05448EE3D08641622CECC70CB97670896D6EBA8B7CBBBE691FDCF2B7F85F243"
+  },
+  {
+   "path": "Arabic_TribalPack.esp",
+   "size": 1611,
+   "sha256": "E2DAFC97D984A363DAAB30F203A056D7DB9DCAFDD6E9970763B117962CD4E32C"
+  },
+  {
+   "path": "Textures/Fonts/AR_Baked-in_Monofonto_Large.fnt",
+   "size": 14632,
+   "sha256": "E5CE889AC44C441E94DAC79961D0016660CFB656B288FF0833E2E80BBEBB376D"
+  },
+  {
+   "path": "Textures/Fonts/AR_Baked-in_Monofonto_Large.tex",
+   "size": 4194312,
+   "sha256": "489B5B37FD2B3FE4C17B3C9DE69C344412A82CFC6C7F0DFE9A5D14F38EE6288B"
+  },
+  {
+   "path": "Textures/Fonts/AR_Fixedsys_Comp_uniform_width.fnt",
+   "size": 14632,
+   "sha256": "0B951924CEB0D63DC504FFF47AB71C8BABE4384D88B86E97C2A0F3800B8931F7"
+  },
+  {
+   "path": "Textures/Fonts/AR_Fixedsys_Comp_uniform_width.tex",
+   "size": 4194312,
+   "sha256": "A931648E6CC9AFF2A940784F30F773D1C1AF1B30128E24C0A1E645277507A86B"
+  },
+  {
+   "path": "Textures/Fonts/AR_Glow_Futura_Caps_Large.fnt",
+   "size": 14632,
+   "sha256": "CA20C8E41554B32F9634D8CF748A74AAC31CB406FAC415827B49C8CCA478982B"
+  },
+  {
+   "path": "Textures/Fonts/AR_Glow_Futura_Caps_Large.tex",
+   "size": 4194312,
+   "sha256": "834DA8AB441DD604B43DE25D0F49CD3BC295DF5D3DF83A2AA5FF9AA56799F975"
+  },
+  {
+   "path": "Textures/Fonts/AR_Glow_Monofonto_Large.fnt",
+   "size": 14632,
+   "sha256": "C6FC23F4A3F06EDBA6424509760C696988CFC549D3990D5F79F806B1B2F4B70D"
+  },
+  {
+   "path": "Textures/Fonts/AR_Glow_Monofonto_Large.tex",
+   "size": 4194312,
+   "sha256": "078B0C64D9AAA6811AF5B7188393D9D0E208F3C394E2870E0AE40947091028C7"
+  },
+  {
+   "path": "Textures/Fonts/AR_Glow_Monofonto_Medium.fnt",
+   "size": 14632,
+   "sha256": "DCF33D853C3181B816096960B42BF00492F4E519352653D8D0F993D99D354050"
+  },
+  {
+   "path": "Textures/Fonts/AR_Glow_Monofonto_Medium.tex",
+   "size": 4194312,
+   "sha256": "C2F392B79B1BE7B96E8E8265A448FE74DD249C81C288AF28371E53285892B5CE"
+  },
+  {
+   "path": "Textures/Fonts/AR_Glow_Monofonto_VL_dialogs.fnt",
+   "size": 14632,
+   "sha256": "A4969D0906C71844740CA3CEAA6503CBD922AA4C24460BBFE3E02EA54AAA5EBF"
+  },
+  {
+   "path": "Textures/Fonts/AR_Glow_Monofonto_VL_dialogs.tex",
+   "size": 4194312,
+   "sha256": "716611C26304A72F33DA97F83C918DD9B28DCB043C8FC3D4B007EDB4C32F50A6"
+  },
+  {
+   "path": "Textures/Fonts/AR_Monofonto_Large.fnt",
+   "size": 14632,
+   "sha256": "41071DB02741BCFFD4DEB9216C5149EAE5CA5F7D579D5E9565A543110B9AC539"
+  },
+  {
+   "path": "Textures/Fonts/AR_Monofonto_Large.tex",
+   "size": 4194312,
+   "sha256": "078B0C64D9AAA6811AF5B7188393D9D0E208F3C394E2870E0AE40947091028C7"
+  },
+  {
+   "path": "Textures/Fonts/AR_Monofonto_VeryLarge02_Dialogs2.fnt",
+   "size": 14632,
+   "sha256": "661D1C3A98D618C00B7DFEBC294EC4CA21F0525EE12C752583642C5860447F84"
+  },
+  {
+   "path": "Textures/Fonts/AR_Monofonto_VeryLarge02_Dialogs2.tex",
+   "size": 4194312,
+   "sha256": "489B5B37FD2B3FE4C17B3C9DE69C344412A82CFC6C7F0DFE9A5D14F38EE6288B"
+  },
+  {
+   "path": "Textures/Fonts/AR_NVFont_Test.fnt",
+   "size": 14632,
+   "sha256": "F469A928C65497F8DBB39BAD7130B181EDE83C6214FBEC55E53D1CAC25DDDF1A"
+  },
+  {
+   "path": "Textures/Fonts/AR_NVFont_Test.tex",
+   "size": 4194312,
+   "sha256": "019F3D67A579B8FD12884A2681BB0FDD57C94C655F734BE436279A400AD6E5DB"
+  },
+  {
+   "path": "Textures/Fonts/Baked-in_Monofonto_Large.fnt",
+   "size": 14632,
+   "sha256": "E5CE889AC44C441E94DAC79961D0016660CFB656B288FF0833E2E80BBEBB376D"
+  },
+  {
+   "path": "Textures/Fonts/Fixedsys_Comp_uniform_width.fnt",
+   "size": 14632,
+   "sha256": "0B951924CEB0D63DC504FFF47AB71C8BABE4384D88B86E97C2A0F3800B8931F7"
+  },
+  {
+   "path": "Textures/Fonts/Glow_Futura_Caps_Large.fnt",
+   "size": 14632,
+   "sha256": "CA20C8E41554B32F9634D8CF748A74AAC31CB406FAC415827B49C8CCA478982B"
+  },
+  {
+   "path": "Textures/Fonts/Glow_Monofonto_Large.fnt",
+   "size": 14632,
+   "sha256": "C6FC23F4A3F06EDBA6424509760C696988CFC549D3990D5F79F806B1B2F4B70D"
+  },
+  {
+   "path": "Textures/Fonts/Glow_Monofonto_Medium.fnt",
+   "size": 14632,
+   "sha256": "DCF33D853C3181B816096960B42BF00492F4E519352653D8D0F993D99D354050"
+  },
+  {
+   "path": "Textures/Fonts/Glow_Monofonto_VL_dialogs.fnt",
+   "size": 14632,
+   "sha256": "A4969D0906C71844740CA3CEAA6503CBD922AA4C24460BBFE3E02EA54AAA5EBF"
+  },
+  {
+   "path": "Textures/Fonts/Monofonto_Large.fnt",
+   "size": 14632,
+   "sha256": "41071DB02741BCFFD4DEB9216C5149EAE5CA5F7D579D5E9565A543110B9AC539"
+  },
+  {
+   "path": "Textures/Fonts/Monofonto_VeryLarge02_Dialogs2.fnt",
+   "size": 14632,
+   "sha256": "661D1C3A98D618C00B7DFEBC294EC4CA21F0525EE12C752583642C5860447F84"
+  },
+  {
+   "path": "Textures/Fonts/NVFont_Test.fnt",
+   "size": 14632,
+   "sha256": "F469A928C65497F8DBB39BAD7130B181EDE83C6214FBEC55E53D1CAC25DDDF1A"
+  },
+  {
+   "path": "menus/caravan_bet_menu.xml",
+   "size": 8957,
+   "sha256": "01E8CBB810B678219461152E506A4C363E32FA46AD773DEEB43A5738073CE110"
+  },
+  {
+   "path": "menus/caravan_builddeck_menu.xml",
+   "size": 11141,
+   "sha256": "E7F7B4CCE86C141377F4B041540F1DEA103DA41C9B8B16D488EC09B8714A6034"
+  },
+  {
+   "path": "menus/lockpick_menu.xml",
+   "size": 13977,
+   "sha256": "5B306E6BF1F40CE754C15CE16AAACCD44B0E320C20AC5B03C7207A8C75072BF3"
+  },
+  {
+   "path": "menus/select_menu.xml",
+   "size": 1736,
+   "sha256": "1447EE2AAD8E391CB2E4EB68EF09C8DEC0238C7072EAFCD45187BA60075FE6C4"
+  },
+  {
+   "path": "menus/options/main_menu.xml",
+   "size": 7890,
+   "sha256": "3952D0D3BB15D8B535F97B7F4781354A5D832ABA644695B5EF7197CBC7AA6F04"
+  },
+  {
+   "path": "menus/options/start_menu.xml",
+   "size": 36534,
+   "sha256": "103FE149AB0B27BEE9079E8D4FDF6D715179836E96712B5A0DEC087A371E25C1"
+  }
+ ]
+}

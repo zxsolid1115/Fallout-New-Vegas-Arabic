@@ -1,0 +1,72 @@
+<!-- select_menu.xml -->
+<menu name="SelectMenu">
+	<class> &SelectMenu; </class>
+	<stackingtype> &no_click_past; </stackingtype>
+	<alpha>	0 </alpha>
+	<locus> &true; </locus>
+	<menufade> 0.25 </menufade>
+	
+	<rect name="select_background">
+		<include src="generic_background.xml"/>
+		<x>
+			<copy src="screen()" trait="width"/>
+			<sub src="me()" trait="width"/>
+			<div>2</div>
+		</x>
+		<y>
+			<copy src="screen()" trait="height"/>
+			<sub src="me()" trait="height"/>
+			<div>2</div>
+		</y>
+		<user0>666</user0>	<!-- width -->
+		<user1>580</user1>	<!-- height -->
+		
+		<image name="select_return">
+			<id> 0 </id>
+			<include src="button_basic.xml"/>
+			<clicksound> 2 </clicksound>
+			<string> ิศชน </string>
+			<x>
+				<copy src="parent()" trait="width"/>
+				<sub src="me()" trait="width"/>
+				<sub> 20 </sub>
+			</x>
+			<y>
+				<copy src="parent()" trait="height"/>
+				<sub src="me()" trait="height"/>
+				<sub> 10 </sub>
+			</y>
+		</image>
+		
+		<hotrect name="select_list_container">
+			<include src="list_box.xml"/>
+			<id> 1 </id>
+			<depth> 3 </depth>
+
+			<x> 20 </x>
+			<y> 20 </y>
+			
+			<width>
+				<copy src="parent()" trait="width"/>
+				<sub>
+					<copy src="me()" trait="x"/>
+					<mult> 2 </mult>
+				</sub>
+			</width>
+			
+			<_number_of_visible_items> 12 </_number_of_visible_items>
+		</hotrect>
+	</rect>
+	
+	<template name="select_list_template">
+		<hotrect name="select_list_template_container">
+			<include src="list_box_template.xml"/>
+
+			<user0></user0>			<!-- Item name -->
+			<string> <copy src="me()" trait="user0"/> </string>
+			<_TextOffsetX> 20 </_TextOffsetX>
+			<_TextOffsetY> 16 </_TextOffsetY>
+		</hotrect>
+	</template>
+	
+</menu>
