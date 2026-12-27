@@ -2,7 +2,7 @@
 
 # تعريب Fallout: New Vegas
 
-هذا تعريبي أنا، وهو تعريب بالذكاء الاصطناعي (AI) بالكامل، واشتغلت عليه مع Claude.
+هذا تعريب لعبة Fallout: New Vegas، وهو تعريب بالذكاء الاصطناعي (AI) بالكامل، وعن طريق Claude.
 
 تعريب كامل للعبة الأساسية وكل الإضافات: الحوارات، القوائم، البيب-بوي، الأغراض، المهام، الكمبيوترات والملاحظات.
 
@@ -79,4 +79,4 @@
 
 ---
 
-**Fallout: New Vegas – Arabic translation (v1.4).** Unofficial fan translation of the base game and all DLC. Download the zip from the link above. Requires the English version of the game (Steam or GOG). You are welcome to share and modify it: just credit me and mention that your version is based on my translation. Selling it, or adding viruses or other harmful files to it, is not allowed. My own project, translated entirely with AI. Claude did the text review and fixes, the Arabic font and the launcher.
+**Fallout: New Vegas – Arabic translation (v1.4).** Unofficial fan translation of the base game and all DLC. Download the zip from the link above. Requires the English version of the game (Steam or GOG). You are welcome to share and modify it: just credit me and mention that your version is based on my translation. Selling it, or adding viruses or other harmful files to it, is not allowed. Made entirely with AI, through Claude. Claude did the text review and fixes, the Arabic font and the launcher.
