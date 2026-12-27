@@ -9,7 +9,10 @@
 **النسخة:** 1.4
 
 ## التحميل
-**[اضغط هنا وحمّل التعريب v1.4](https://github.com/zxsolid1115/Fallout-New-Vegas-Arabic/raw/main/Fallout-New-Vegas-Arabic-v1.4.zip)**
+**[اضغط هنا وحمّل التعريب v1.4](https://github.com/zxsolid1115/Fallout-New-Vegas-Arabic/releases/download/v1.4/Fallout-New-Vegas-Arabic-v1.4.zip)**
+
+> [!IMPORTANT]
+> **التحميل فقط من الـ Releases.** لا تحمّل من زر **Code** الأخضر، ولا من ملفات **Source code**.
 
 ## صور من اللعبة
 
@@ -79,4 +82,4 @@
 
 ---
 
-**Fallout: New Vegas – Arabic translation (v1.4).** Unofficial fan translation of the base game and all DLC. Download the zip from the link above. Requires the English version of the game (Steam or GOG). You are welcome to share and modify it: just credit me and mention that your version is based on my translation. Selling it, or adding viruses or other harmful files to it, is not allowed. Made entirely with AI, through Claude. Claude did the text review and fixes, the Arabic font and the launcher.
+**Fallout: New Vegas – Arabic translation (v1.4).** Unofficial fan translation of the base game and all DLC. **Download only from [Releases](https://github.com/zxsolid1115/Fallout-New-Vegas-Arabic/releases/latest)**, not from the green Code button. Requires the English version of the game (Steam or GOG). You are welcome to share and modify it: just credit me and mention that your version is based on my translation. Selling it, or adding viruses or other harmful files to it, is not allowed. Made entirely with AI, through Claude. Claude did the text review and fixes, the Arabic font and the launcher.
