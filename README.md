@@ -11,8 +11,11 @@
 ## التحميل
 **[اضغط هنا وحمّل التعريب v1.4](https://github.com/zxsolid1115/Fallout-New-Vegas-Arabic/releases/download/v1.4/Fallout-New-Vegas-Arabic-v1.4.zip)**
 
-> [!IMPORTANT]
-> **التحميل فقط من الـ Releases.** لا تحمّل من زر **Code** الأخضر، ولا من ملفات **Source code**.
+> **تنبيه: التحميل فقط من الـ [Releases](https://github.com/zxsolid1115/Fallout-New-Vegas-Arabic/releases/latest).** لا تحمّل من زر **Code** الأخضر، ولا من ملفات **Source code**.
+
+**وين الـ Releases؟** على يمين الصفحة في الكمبيوتر، وبالجوال انزل تحت لين تلقاها:
+
+![مكان التحميل من الـ Releases](screenshots/how-to-download.png)
 
 ## صور من اللعبة
 
